@@ -19,9 +19,7 @@ const Images = () => {
           alt="Hero"
           className="w-full h-full object-cover"
         />
-        <p className="absolute left-10 bottom-10 text-white text-2xl font-semibold">
-          Some text on image
-        </p>
+        
       </section>
 
       {/* ⭐ LEFT (3) + RIGHT (2) GRID SECTION ⭐ */}

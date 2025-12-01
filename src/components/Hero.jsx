@@ -63,7 +63,7 @@ const Hero = () => {
       onMouseEnter={() => setIsHover(true)}
       onMouseLeave={() => setIsHover(false)}
     >
-      <h1 className='text-4xl text-red-500 font-bold ml-10'>BAIC</h1>
+      <h1 className='text-4xl text-red-500 font-bold ml-30'>BAIC</h1>
 
       <ul className="hidden md:flex gap-10 font-medium tracking-wide">
         <li className="cursor-pointer hover:text-gray-600">Models</li>
